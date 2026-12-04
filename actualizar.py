@@ -7,7 +7,7 @@ from pathlib import Path
 
 from playwright.sync_api import Error as PlaywrightError, sync_playwright
 
-SOURCE = "https://ciriaco.netlify.app/"
+SOURCE = "https://ciriaco.onrender.com/"
 OUTPUT = Path(__file__).resolve().parent / "canales.m3u"
 HASH = re.compile(r"^acestream://[0-9a-f]{40}$", re.IGNORECASE)
 MIN_CHANNELS = 12

@@ -26,7 +26,7 @@ URL estable para Jellyfin:
 
 https://raw.githubusercontent.com/titoflorenn/ciriaco-acestream/main/canales.m3u
 
-GitHub Actions consulta `https://ciriaco.netlify.app/` cada 3 horas y modifica `canales.m3u` únicamente si detecta cambios.
+GitHub Actions consulta `https://ciriaco.onrender.com/` cada 3 horas y modifica `canales.m3u` únicamente si detecta cambios.
 Se ejecuta también manualmente desde **Actions > Actualizar Ciriaco M3U > Run workflow**.
 Se utiliza Playwright porque los enlaces pueden generarse mediante JavaScript.
 Se eliminan hashes repetidos; se preservan variantes diferentes del mismo canal.
