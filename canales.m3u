@@ -1,6 +1,18 @@
 #EXTM3U
 #EXTINF:-1 group-title="Ciriaco AceStream",1 Federacion (SOLO EVENTOS) --> NEW ERA III
 acestream://6adb885bc4b91164c17bcf99375b68c41abe6ac1
+#EXTINF:-1 group-title="Ciriaco AceStream",DAZN Baloncesto 1080p * --> Elcano
+acestream://38ec986fe6fc28a46b42b31dceb1eefdec9ce69f
+#EXTINF:-1 group-title="Ciriaco AceStream",DAZN Baloncesto 1080p ** --> Elcano
+acestream://7b9da56bdb17a2ac2c8b65cf049c90095598e8aa
+#EXTINF:-1 group-title="Ciriaco AceStream",DAZN Baloncesto 2 720p * --> Elcano
+acestream://60bfcdfa3c7a852c2369079b6d5240243a6c9907
+#EXTINF:-1 group-title="Ciriaco AceStream",DAZN Baloncesto 3 1080p ** --> Elcano
+acestream://bae1c442374149769b4ab96b540bbdc0db821ec3
+#EXTINF:-1 group-title="Ciriaco AceStream",DAZN Baloncesto 3 720p * --> Elcano
+acestream://fe48d555750682f9dd02430a33f8d74ec15e5ae6
+#EXTINF:-1 group-title="Ciriaco AceStream",DAZN Baloncesto 720p * --> Elcano
+acestream://885d3c1e640faf0fd76d52e59b85ce9408014b73
 #EXTINF:-1 group-title="Ciriaco AceStream",DAZN LALIGA --> NEW ERA VI
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 #EXTINF:-1 group-title="Ciriaco AceStream",DAZN LaLiga --> New Loop
@@ -17,18 +29,62 @@ acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
 acestream://36cad67fed5a739757a9db844a551aa845a8d51b
 #EXTINF:-1 group-title="Ciriaco AceStream",Eleven Sports 1 HD [PL] --> SPORTV
 acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 group-title="Ciriaco AceStream",Esport3 1080p * --> Elcano
+acestream://fb5b9b30510430d606be5510e346a11eb6b993e5
+#EXTINF:-1 group-title="Ciriaco AceStream",Esport3 720p * --> Elcano
+acestream://e2fdb65f628196525bf1c6fdd23637032ae8d0f8
 #EXTINF:-1 group-title="Ciriaco AceStream",Eurosport 1 --> NEW ERA III
 acestream://62a5750be4d2218b1064f83afaac4770fd92350d
 #EXTINF:-1 group-title="Ciriaco AceStream",Eurosport 1 --> SPORTV
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
 #EXTINF:-1 group-title="Ciriaco AceStream",LALIGA HYPERMOTION --> NEW ERA VI
 acestream://135c420f704d717b8913b2a66b2722fd6b2c127c
+#EXTINF:-1 group-title="Ciriaco AceStream",LaLiga TV Hypermotion 1080p * --> Elcano
+acestream://96ff1319318fc8b2654c99469696d9c514c1a74d
+#EXTINF:-1 group-title="Ciriaco AceStream",LaLiga TV Hypermotion 1080p ** --> Elcano
+acestream://93ec6cc79675602d7fd724340d7e10aac8deb33e
+#EXTINF:-1 group-title="Ciriaco AceStream",LaLiga TV Hypermotion 2 1080p * --> Elcano
+acestream://55df1b623b34e431df8a1b3fa85599629e6f8c66
+#EXTINF:-1 group-title="Ciriaco AceStream",LaLiga TV Hypermotion 2 720p * --> Elcano
+acestream://030fad49ad68d8ba4ab08a46a84e36b85b679bd1
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Baloncesto 1080p * --> Elcano
+acestream://4aa6a58adc80b4cea07fb124ce03595a52053c66
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Baloncesto 1080p ** --> Elcano
+acestream://10517dc42d5b99eec2372ebb607df74244ed56f9
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Baloncesto 2 1080p * --> Elcano
+acestream://116aec556a48181516b19c70a11f2e7d29d131d9
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Baloncesto 2 1080p ** --> Elcano
+acestream://0b3b635f59b574e19eda9bdceaa21d61ba9cbc11
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Baloncesto 3 1080p * --> Elcano
+acestream://09a24da3f2c16bc553bc2a2b9bd00353b16eb989
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Baloncesto 3 1080p ** --> Elcano
+acestream://4c350d453239f886f65b7fe5daeebe9f0e4fcf1e
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ LaLiga 1080p ** --> Elcano
+acestream://4e82faeab71cc424d211394281d86899cbaa19ee
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ LaLiga 1080p ** --> Elcano
+acestream://90e5a8dbd129a9a50e6cb83ac8484677985fbff4
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ LaLiga 1080p ** --> Elcano
+acestream://c041c5dd05618566ef47dd30338775cc651cc3db
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ LaLiga 2 720p ** --> Elcano
+acestream://fc1b403c32a8c255e6ae336fb4491f616ccd843a
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Liga de Campeones 1080p * --> Elcano
+acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Liga de Campeones 1080p ** --> Elcano
+acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Liga de Campeones 1080p ** --> Elcano
+acestream://d5ead78367b0f9427ffbf2d6e32f340b65c46b13
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Liga de Campeones 720p ** --> Elcano
+acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
 #EXTINF:-1 group-title="Ciriaco AceStream",M+ Vamos --> New Loop
 acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ VAMOS 2 1080p ** --> Elcano
+acestream://93093630e69cb55fd98345a18cdee97ccf98b304
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ VAMOS 2 720p * --> Elcano
+acestream://57506bf315f1b138713ea72c2e97e62dd3bdbe1d
+#EXTINF:-1 group-title="Ciriaco AceStream",M+ Vamos 720p * --> Elcano
+acestream://47d56510611cc08a1210ce1eabf9a309dc50fa0c
 #EXTINF:-1 group-title="Ciriaco AceStream",M. Deportes 2 HD --> New Loop
 acestream://3afe1af18f8ff78e9946856911b00c67477052b5
-#EXTINF:-1 group-title="Ciriaco AceStream",M. Deportes 4 HD --> New Loop
-acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
 #EXTINF:-1 group-title="Ciriaco AceStream",M. Deportes HD --> New Loop
 acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
 #EXTINF:-1 group-title="Ciriaco AceStream",M. LaLiga (disabled) --> New Loop
@@ -71,6 +127,16 @@ acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 group-title="Ciriaco AceStream",nSport+ [PL] --> SPORTV
 acestream://5f595b1bbade5e7c915d99f90645f4c30d4ba540
+#EXTINF:-1 group-title="Ciriaco AceStream",RFEF TV 1080p * --> Elcano
+acestream://465ce25ecfdde3c0dfc0bbe9ee2e67a0122af8ed
+#EXTINF:-1 group-title="Ciriaco AceStream",RFEF TV 1080p * --> Elcano
+acestream://86153335e0add10d241c3c88983b8a54a14aa574
+#EXTINF:-1 group-title="Ciriaco AceStream",RFEF TV 1080p ** --> Elcano
+acestream://64b6821813c0a169dfae4a26080d8bc552088dc3
+#EXTINF:-1 group-title="Ciriaco AceStream",Teledeporte 1080p * --> Elcano
+acestream://299bd6a1886d10bdfa91a0a4a548bb0f39b5ecc6
+#EXTINF:-1 group-title="Ciriaco AceStream",Teledeporte 1080p ** --> Elcano
+acestream://c1b0b9cc3ae824d1443da6f4202ea1523ed0ec77
 #EXTINF:-1 group-title="Ciriaco AceStream",TELEDEPORTE Spain --> New Loop
 acestream://4048be88f84250719e864868e537612f389df48e
 #EXTINF:-1 group-title="Ciriaco AceStream",Vamos --> NEW ERA III
