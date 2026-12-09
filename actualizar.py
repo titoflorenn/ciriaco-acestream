@@ -11,40 +11,47 @@ SOURCE = "https://ciriaco.onrender.com/"
 OUTPUT = Path(__file__).resolve().parent / "canales.m3u"
 HASH = re.compile(r"^acestream://[0-9a-f]{40}$", re.IGNORECASE)
 MIN_CHANNELS = 12
+ELCANO_LINKS = '.enlaces-elcano-integrados a[href^="acestream://"]'
 
 def extract(page):
     # Incluye enlaces ocultos en paneles desplegables, igual que el JSON original.
-    return page.evaluate("""() => Array.from(document.querySelectorAll('a[href]'))
+    return page.evaluate(r"""() => Array.from(document.querySelectorAll('a[href]'))
       .map(a => ({nombre: (a.textContent || a.getAttribute('title') || '').trim(),
                   url: a.getAttribute('href') || ''}))
-      .filter(a => a.url.startsWith('acestream://'))""")
+      .filter(a => /^acestream:\/\/[0-9a-f]{40}$/i.test(a.url))""")
+
+def collect_page(page):
+    response = page.goto(SOURCE, wait_until="domcontentloaded", timeout=60000)
+    if not response or not response.ok:
+        raise OSError("La página de Ciriaco no está disponible.")
+    if page.locator("td[data-elcano-canales]").count():
+        # New Loop is in the initial document. Elcano is inserted into the
+        # popups after the browser finishes loading the provider data.
+        page.locator(ELCANO_LINKS).first.wait_for(state="attached", timeout=25000)
+    gathered = []
+    gathered.extend(extract(page))
+    for _ in range(12):
+        page.evaluate("window.scrollBy(0, window.innerHeight * 2)")
+        page.wait_for_timeout(280)
+        gathered.extend(extract(page))
+    if len({entry["url"] for entry in gathered}) < MIN_CHANNELS:
+        buttons = page.get_by_text("Ver enlaces", exact=True)
+        for i in range(min(buttons.count(), 100)):
+            try:
+                buttons.nth(i).click(timeout=900)
+                gathered.extend(extract(page))
+            except PlaywrightError:
+                continue
+    return gathered
 
 def collect():
-    gathered = []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
         try:
             page = browser.new_page(locale="es-ES", viewport={"width": 1366, "height": 900})
-            page.goto(SOURCE, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_timeout(2200)
-            gathered.extend(extract(page))
-            # Algunos eventos pueden cargarse al desplazarse.
-            for _ in range(12):
-                page.evaluate("window.scrollBy(0, window.innerHeight * 2)")
-                page.wait_for_timeout(280)
-                gathered.extend(extract(page))
-            # Si los enlaces se añaden al abrir paneles, desplegarlos.
-            if len({x["url"] for x in gathered}) < MIN_CHANNELS:
-                buttons = page.get_by_text("Ver enlaces", exact=True)
-                for i in range(min(buttons.count(), 100)):
-                    try:
-                        buttons.nth(i).click(timeout=900)
-                        gathered.extend(extract(page))
-                    except Exception:
-                        continue
+            return collect_page(page)
         finally:
             browser.close()
-    return gathered
 
 def normalize(raw):
     unique = {}
