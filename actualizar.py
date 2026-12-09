@@ -82,24 +82,21 @@ def main():
     old_count = previous_count(old)
     def keep_previous(reason):
         if old.lstrip().startswith("#EXTM3U") and old_count >= MIN_CHANNELS:
-            print(f"Aviso: {reason}. Se conserva la lista anterior de {old_count} enlaces; se volverá a intentar en la próxima ejecución.")
-            return True
-        return False
+            raise RuntimeError(f"{reason}. Se conserva la lista anterior de {old_count} enlaces; se volverá a intentar en la próxima ejecución.")
     try:
         entries = normalize(collect())
     except (PlaywrightError, OSError):
-        if keep_previous("no se ha podido consultar una nueva lista"):
-            return
+        keep_previous("No se ha podido consultar una nueva lista")
         raise
     print(f"Encontrados: {len(entries)} enlaces únicos. Lista anterior: {old_count}.")
     if len(entries) < MIN_CHANNELS:
-        if keep_previous(f"lectura incompleta ({len(entries)} enlaces)"):
-            return
+        keep_previous(f"Lectura incompleta ({len(entries)} enlaces)")
         raise RuntimeError(f"Extracción incompleta ({len(entries)} enlaces); se conserva la lista anterior.")
     if old_count and len(entries) < old_count * 0.30:
-        if keep_previous("la lectura perdió más del 70 % de enlaces"):
-            return
+        keep_previous("La lectura perdió más del 70 % de enlaces")
         raise RuntimeError("La extracción perdió más del 70 % de enlaces; no se sobrescribe la lista.")
+    if " --> Elcano\n" in old and not any(name.endswith(" --> Elcano") for _, name in entries):
+        keep_previous("La lectura no incluye ninguna señal de Elcano")
     updated = render(entries)
     if updated == old:
         print("Sin cambios: no se modifica la M3U.")
