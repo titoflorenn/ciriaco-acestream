@@ -59,10 +59,6 @@ acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9
 #EXTINF:-1 group-title="Ciriaco AceStream",Eleven Sports 3 [BE] --> SPORTV
 acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
-#EXTINF:-1 group-title="Ciriaco AceStream",Eleven Sports 3 HD [PL] --> SPORTV
-acestream://b146ee4b6e16c9df58e27bd02ffd6cea840ff212
-#EXTINF:-1 group-title="Ciriaco AceStream",Eleven Sports 4 HD [PL] --> SPORTV
-acestream://458a0ddd7d193f6d2750cd14d03a47f47a808e09
 #EXTINF:-1 group-title="Ciriaco AceStream",Esport3 1080p ** --> Elcano
 acestream://761e7f978a36dff56a37a78003356e41c2202c75
 #EXTINF:-1 group-title="Ciriaco AceStream",Eurosport 1 --> NEW ERA III
@@ -161,12 +157,6 @@ acestream://b36a85f184021ab4d81a48d205892eca3ae10431
 acestream://930ac4d95033723726d8a5223743c5cf2c46c73d
 #EXTINF:-1 group-title="Ciriaco AceStream",Movistar+ --> NEW ERA III
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 group-title="Ciriaco AceStream",Polsat Sport Premium 2 [PL] --> SPORTV
-acestream://3147c586346aee00c005d1caa55204d38678c95f
-#EXTINF:-1 group-title="Ciriaco AceStream",Real Madrid TV --> New Loop
-acestream://f5341f8fecbd060a7ad4ef812fef82fc7b0821b4
-#EXTINF:-1 group-title="Ciriaco AceStream",Real Madrid TV 1080p ** --> Elcano
-acestream://1d78709bec29e808d3b1faac099aa80f256590b9
 #EXTINF:-1 group-title="Ciriaco AceStream",RFEF TV 1080p * --> Elcano
 acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
 #EXTINF:-1 group-title="Ciriaco AceStream",Sky Sport Golf ** --> Elcano
@@ -175,8 +165,6 @@ acestream://a2a0bddf8816babbbc1a700521df07f8a27750ea
 acestream://83f10a526eff9c9635550ea6a76216ba0314fcee
 #EXTINF:-1 group-title="Ciriaco AceStream",Sky Sports Main Event [UK] --> New Loop
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 group-title="Ciriaco AceStream",SkySP PL [UK] --> New Loop
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 group-title="Ciriaco AceStream",Teledeporte 1080p * --> Elcano
 acestream://285cef3fd38897effbb649df459bc56ef013cb48
 #EXTINF:-1 group-title="Ciriaco AceStream",Teledeporte 1080p ** --> Elcano
